@@ -8,7 +8,7 @@ class Restaurant:
 
     def describe_restaurant(self):
         """Prints name and cuisine."""
-        print(f"{self.restaurant_name.title()} {self.cuisine_type.title()} ")
+        print(f"{self.restaurant_name.title()} serves {self.cuisine_type.title()} ")
 
     def open_restaurant(self):
         """Prints a message indicating that the restaurant is open."""

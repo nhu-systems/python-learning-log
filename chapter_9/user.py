@@ -1,0 +1,31 @@
+"""Defines classes for users, admins, and admin privileges."""
+
+class User:
+    """Prints info about a user."""
+
+    def __init__(self, first_name, last_name, location, field):
+        """Initializes first and last names and other information about the user."""
+        self.first_name = first_name
+        self.last_name = last_name
+        self.location = location
+        self.field = field
+        self.login_attempts = 0
+
+    def describe_user(self):
+        """Prints a summary of the user's information."""
+        print(f"First name: {self.first_name.title()}")
+        print(f"Last name: {self.last_name.title()}")
+        print(f"Location: {self.location.title()}")
+        print(f"Field: {self.field.title()}")
+
+    def greet_user(self):
+        """Prints a personalized greeting to the user."""
+        print(f"Hello {self.first_name.title()}!")
+
+    def increment_login_attempts(self):
+        """Increments the value of login_attempts by 1."""
+        self.login_attempts += 1
+
+    def reset_login_attempts(self):
+        """Resets the value of login_attempts to 0."""
+        self.login_attempts = 0 
